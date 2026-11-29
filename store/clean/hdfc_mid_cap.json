@@ -1,0 +1,87 @@
+{
+  "id": "hdfc_mid_cap",
+  "name": "HDFC Mid Cap Fund Direct Growth",
+  "type": "mid_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "fetched_at": "2026-11-29",
+  "fetch_method": "http",
+  "fields": {
+    "expense_ratio": "0.73%",
+    "exit_load": "A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
+    "min_sip": "₹100",
+    "min_lumpsum": "₹100",
+    "lock_in": null,
+    "riskometer": "Moderately High",
+    "benchmark": "NIFTY Midcap 150 Total Return Index",
+    "fund_manager": "Chirag Setalvad",
+    "aum": "(AUM)",
+    "launch_date": "10 Dec 1999",
+    "nav_date": "27-Nov-2026",
+    "fund_category": "average (",
+    "investment_objective": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.",
+    "stamp_duty": "A form of tax payable for the purchase or sale of an asset or security.",
+    "tax_implication": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
+  },
+  "field_sources": {
+    "expense_ratio": "text",
+    "exit_load": "text",
+    "min_sip": "text",
+    "min_lumpsum": "text",
+    "benchmark": "text",
+    "aum": "text",
+    "launch_date": "text",
+    "fund_category": "text",
+    "investment_objective": "text",
+    "stamp_duty": "text",
+    "tax_implication": "text",
+    "riskometer": "json",
+    "fund_manager": "json",
+    "nav_date": "json"
+  },
+  "sections": [
+    {
+      "heading": "Minimum investments",
+      "text": "Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100"
+    },
+    {
+      "heading": "Understand terms",
+      "text": "Annualised returns Average of the yearly returns of a mutual fund over a given period. Absolute returns The total return of a mutual fund over a given period."
+    },
+    {
+      "heading": "Returns and rankings",
+      "text": "Annualised returns Absolute returns Name 3Y 5Y 10Y All Fund returns +15.8% +19.5% +18.0% +19.8% Category average ( Equity Mid Cap ) +14.6% +15.7% +17.3% +18.4% Rank ( Equity Mid Cap ) 14 3 7 --"
+    },
+    {
+      "heading": "Understand terms",
+      "text": "Expense ratio A fee payable to a mutual fund house for managing your mutual fund investments. It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses. Tax A percentage of your capital gains payable to the government upon exiting your mutual fund investments. Taxation is categorized as long-term capital gains (LTCG) and short-term capital gains (STCG) depending on your holding period and the type of fund."
+    },
+    {
+      "heading": "Exit load",
+      "text": "A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment. Stamp duty A form of tax payable for the purchase or sale of an asset or security."
+    },
+    {
+      "heading": "Exit Load",
+      "text": "01 Jan 2013 Exit load of 1% if redeemed within 1 year."
+    },
+    {
+      "heading": "Exit load",
+      "text": "Exit load of 1% if redeemed within 1 year. Stamp duty on investment: 0.005% (from July 1st, 2020) from July 1st 2020"
+    },
+    {
+      "heading": "Tax implication",
+      "text": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%. Check past data"
+    },
+    {
+      "heading": "Fund management",
+      "text": "CS Chirag Setalvad Jan 2013 - Present View details Education Mr. Setalvad is a B. Sc and MBA from University of North Carolina. Experience Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V. Also manages these schemes HDFC Mid Cap Fund Direct Growth HDFC Small Cap Fund Direct Growth HDFC Retirement Fund Equity Plan Direct Growth HDFC Retirement Fund Hybrid Equity Plan Direct Growth HDFC Retirement Fund Hybrid Debt Plan Direct Growth HDFC Children's Fund Direct Plan DM Dhruv Muchhal Jun 2023 - Present View details Education Mr. Dhruv has done B.Com, CA and CFA Experience Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Value Fund Direct Plan Growth HDFC Ultra Short to Short Term Fund Direct Growth HDFC Focused Fund Direct Growth HDFC Floating Interest Rates Fund Direct Plan Growth HDFC Balanced Advantage Fund Direct Growth HDFC Dynamic Term Fund Direct Plan Growth HDFC Medium Term Fund Direct Growth HDFC Medium to Long Term Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Corporate Bond Fund Direct Plan Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Short Term Fund Direct Plan Growth HDFC ELSS Tax Saver Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth HDFC Credit Risk Fund Direct Growth HDFC Banking and PSU Debt Fund Direct Growth HDFC Arbitrage Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Small Cap Fund Direct Growth HDFC Ultra Short Term Fund Direct Growth HDFC Liquid Direct Plan Growth HDFC Overnight Fund Direct Growth HDFC Money Market Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC Long Term Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Children's Fund Direct Plan HDFC Innovation Fund Direct Growth About HDFC Mid Cap Fund Direct Growth HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 27 Nov 2026 is ₹232.01. The HDFC Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year. ;"
+    },
+    {
+      "heading": "Investment Objective",
+      "text": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies. Fund benchmark NIFTY Midcap 150 Total Return Index Scheme Information Document(SID)"
+    },
+    {
+      "heading": "Fund house",
+      "text": "HDFC Mutual Fund Rank (total assets) #2 in India Total AUM ₹9,33,671.14 Cr Date of Incorporation 10 Dec 1999 Phone 022 – 66316333 E-mail [email protected] Website http://www.hdfcfund.com Launch Date 10 Dec 1999 Address \"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020 Custodian -- Registrar & Transfer Agent Cams Email [email protected] Website www.camsonline.com Address 7th Floor, Tower II, Rayala Towers, 158, Anna Salai, Home > Mutual Funds > HDFC Mutual Fund > HDFC Mid Cap Fund Direct Growth Vaishnavi Tech Park, South Tower, 3rd Floor Sarjapur Main Road, Bellandur, Bengaluru – 560103 Karnataka Contact Us Download the App GROWW About Us Pricing Blog Media & Press Careers Help & Support Trust & Safety Investor Relations PRODUCTS Stocks F&O MTF ETF IPO Mutual Funds Commodities Groww Terminal 915 Terminal Stock Screens Algo Trading Groww Charts Groww Digest Demat Account Groww AMC PMS Bonds Credit US Stocks © 2016- 2026 Groww. All rights reserved. Version: 8.2.4 Share Market Indices F&O Mutual Funds ETFs Funds By Groww Calculators IPO Miscellaneous Top Gainers Stocks 52 Weeks High Stocks Tata Motors NHPC ITC Wipro BSE NTPC Top Losers Stocks 52 Weeks Low Stocks IREDA State Bank of India Adani Power CDSL Cochin Shipyard SJVN Most Traded Stocks Stocks Market Calender Tata Steel Tata Power Bharat Heavy Electricals Indian Oil Corporation HUDCO SAIL Stocks Feed Suzlon Energy Zomato (Eternal) Yes Bank Infosys NBCC IRCTC Share Market Live Update FII DII Activity IRFC Bharat Electronics HDFC Bank Vedanta Reliance Power Jaiprakash Power Ventures Stocks Sectors NIFTY 50 NIFTY Midcap 100 NIFTY 100 US Tech 100 NIFTY Realty Nikkei index SENSEX NIFTY Smallcap 100 NIFTY Auto Dow Jones Futures NIFTY PSU Bank NIFTY FMCG NIFTY BANK NIFTY MIDCAP 150 KOSPI Index Dow Jones Index Gift Nifty BSE BANKEX India VIX NIFTY Pharma HANG SENG Index BSE 100 FTSE 100 Index S&P 500 NIFTY NEXT 50 NIFTY Metal DAX Index NIFTY Fin Service CAC Index Nifty Pvt Bank NIFTY Bank Options SBI Options Bajaj Finance Options Axis Bank Options Hindustan Unilever Options NIFTY Bank Futures Finnifty Futures ITC Futures ICICI Bank Futures Biocon Futures Indusind Bank Futures Crude Oil Mini Future Price Gold Petal Future Price Silver Micro Future Price Nickel Future Price Natural Gas Mini MCX Option Chain Copper MCX Option Chain NIFTY 50 Options HDFC Bank Options Wipro Options DLF Options REC Options Yes Bank Futures Zomato Futures Ashok Leyland Futures HDFC Bank Futures UPL Futures Adani Enterprises Futures Gold Future Price Natural Gas Future Price Zinc Future Price Gold MCX Option Chain Gold Mini MCX Option Chain Commodities Expiry Calendar Bse Sensex Options Tata Steel Options NTPC Options Bajaj Auto Options Indusind Bank Options Tata Motors Futures Infosys Futures Asian Paints Futures Lupin Futures Cipla Futures IDFC First Bank Futures Gold Mini Future Price Natural Gas Mini Future Price Copper Future Price Crude Oil MCX Option Chain Silver MCX Option Chain Finnifty Options Infosys Options Asian Paints Options Coal India Options Ashok Leyland Options Tata Steel Futures BSE Sensex Futures Wipro Futures DLF Futures Bajaj Finance Futures Piramal Enterprises Futures Gold Ten Future Price Silver Future Price Aluminium Future Price Crude Oil Mini MCX Option Chain Silver Mini MCX Option Chain Tata Motors Options ITC Options ICICI Bank Options Adani Enterprises Options NIFTY 50 Futures Coal India Futures Axis Bank Futures Vedanta Futures Reliance Industries Futures Hindustan Copper Futures Crude Oil Future Price Gold Guinea Future Price Silver Mini Future Price Electricity Future Price Natural Gas MCX Option Chain Zinc MCX Option Chain MF Screener Debt Mutual Funds Best Multicap Mutual funds Best Contra Mutual funds Best Conservative Hybrid Mutual funds SBI Contra Fund Nippon India Nifty 500 Momentum 50 Index Fund HDFC Balanced Advantage Fund Quant Mid Cap Fund Bank of India Small Cap Fund Quant Multi Asset Fund Nippon India TATA Bandhan Edelweiss HSBC Union Quantum Shriram Compare Mutual Funds Best Debt Mutual funds Best Large Cap Mutual funds Best Value Oriented Mutual funds Parag Parikh Flexi Cap Fund HDFC Mid Cap Opportunities Fund Motilal Oswal Nifty India Defence Index Fund ICICI Prudential India Opportunities Fund Kotak Small Cap Fund Canara Robeco Bluechip Equity Fund GrowwMF Motilal Oswal Aditya Birla Axis Bank of India Bajaj Finserv Helios ITI Trust MF Knowledge Centre Best Equity Mutual funds Best Small Cap Mutual funds Best Arbitrage Mutual funds Motilal Oswal Midcap Fund SBI Small Cap Fund HDFC Small Cap Fund Kotak Multicap Fund ICICI Prudential Infrastructure Fund Bandhan Nifty Alpha 50 Index Fund SBI Quant Mirae Asset DSP Baroda BNP Paribas Mahindra Manulife Sundaram Samco Taurus Mutual Fund Houses Best Hybrid Mutual funds Best ELSS Mutual funds Best Dividend Yield Mutual funds Nippon India Small Cap Fund HDFC Flexi Cap Fund Tata Small Cap Fund Tata Ethical Fund Mirae Asset ELSS Tax Saver Fund Quant Infrastructure Fund HDFC PPFAS UTI Kotak Mahindra Zerodha Invesco Navi PGIM Mutual Funds Categories Best MidCap Mutual funds Best Sectoral Mutual funds Best Aggressive Hybrid Mutual funds Quant Small Cap Fund SBI Magnum Children's Benefit Fund UTI Nifty 50 Index Fund JM Flexicap Fund HSBC Small Cap Fund Franklin India Multi Cap Fund ICICI Prudential LIC Canara Robeco Whiteoak Franklin Templeton NJ JM 360 One International Silver Midcap Liquid Debt Index Bank Nifty Nifty IT Equity Nifty 50 Nifty Metal Nifty Auto Commodity Nifty Next 50 Healthcare Groww Gold Sensex Defence Groww Arbitrage Fund Groww ELSS Tax Saver Fund Groww Banking & Financial Services Fund Groww Gold ETF FOF Groww Gold ETF Groww Short Duration Fund Groww Aggressive Hybrid Fund Groww Nifty Smallcap 250 Index Fund Groww Multicap Fund Groww Nifty India Defence ETF Groww Liquid Fund Groww Dynamic Bond Fund Groww Nifty Non Cyclical Consumer Index Fund Groww Nifty India Railways PSU Index Fund Groww Nifty India Railways ETF Gro"
+    }
+  ]
+}
