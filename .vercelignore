@@ -13,7 +13,6 @@ eval/
 scripts/
 Data/
 Doc/
-models/
 *.md
 
 store/raw/

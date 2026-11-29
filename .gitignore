@@ -15,7 +15,6 @@ __pycache__/
 /data/
 
 # ONNX model files (~90 MB) — downloaded on first use (locally into models/, on Vercel into /tmp)
-/models/
 
 # eval output (regenerate with python eval/run_eval.py)
 eval/report.md
