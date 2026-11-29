@@ -120,13 +120,71 @@ def onnx_model_dir() -> Path:
     return Path(tempfile.gettempdir()) / "onnx_models" / "all-MiniLM-L6-v2"
 
 
+def _model_complete(folder: Path) -> bool:
+    """All model files present and model.onnx not obviously truncated."""
+    onnx = folder / "onnx"
+    if not all((onnx / f).exists() for f in ONNX_FILES):
+        return False
+    return (onnx / "model.onnx").stat().st_size > 10 * 1024 * 1024     # real file is ~90 MB
+
+
+def _new_onnx_ef():
+    from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2
+    return ONNXMiniLM_L6_V2(preferred_providers=["CPUExecutionProvider"])
+
+
+def _download_atomically(final: Path) -> None:
+    """
+    Download + extract into a private staging folder, then rename it into place.
+    A download interrupted half-way (e.g. a serverless timeout) therefore never
+    leaves a half-written model where the next request would find it.
+    """
+    staging = final.parent / f".staging-{os.getpid()}-{os.urandom(4).hex()}"
+    shutil.rmtree(staging, ignore_errors=True)
+    ef = _new_onnx_ef()
+    ef.DOWNLOAD_PATH = str(staging)
+    if hasattr(ef, "_download_model_if_not_exists"):
+        ef._download_model_if_not_exists()
+    else:                                              # older/newer chromadb: a first call downloads
+        ef(["warm up"])
+    archive = staging / "onnx.tar.gz"
+    if archive.exists():
+        archive.unlink()                               # save ~80 MB of /tmp space
+    if not _model_complete(staging):
+        shutil.rmtree(staging, ignore_errors=True)
+        raise RuntimeError("ONNX model download did not complete")
+    final.parent.mkdir(parents=True, exist_ok=True)
+    shutil.rmtree(final, ignore_errors=True)
+    try:
+        staging.rename(final)
+    except OSError:                                    # another worker finished first
+        shutil.rmtree(staging, ignore_errors=True)
+
+
 @lru_cache(maxsize=1)
 def get_onnx_ef():
-    from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2
-    ef = ONNXMiniLM_L6_V2(preferred_providers=["CPUExecutionProvider"])
-    ef.DOWNLOAD_PATH = str(onnx_model_dir())          # instance override of the cache folder
-    log.info("ONNX MiniLM model folder: %s", ef.DOWNLOAD_PATH)
-    return ef
+    """
+    Load the ONNX MiniLM model, downloading it safely if needed.
+    If the files on disk are corrupt (they fail to load), delete them and
+    download once more. Exceptions are not cached, so a later call retries.
+    """
+    folder = onnx_model_dir()
+    for attempt in (1, 2):
+        if not _model_complete(folder):
+            log.info("Downloading ONNX MiniLM model to %s …", folder)
+            _download_atomically(folder)
+        ef = _new_onnx_ef()
+        ef.DOWNLOAD_PATH = str(folder)                 # instance override of the cache folder
+        try:
+            ef(["warm up"])                            # forces the model to load now
+            log.info("ONNX MiniLM model ready: %s", folder)
+            return ef
+        except Exception as e:                         # noqa: BLE001 — corrupt / partial files
+            log.warning("ONNX model at %s failed to load (%s: %s); re-downloading",
+                        folder, e.__class__.__name__, str(e)[:120])
+            shutil.rmtree(folder, ignore_errors=True)
+            if attempt == 2:
+                raise
 
 
 def _normalise(v) -> list[float]:
