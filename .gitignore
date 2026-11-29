@@ -1,0 +1,29 @@
+# secrets
+.env
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# generated pipeline data
+# The Chroma index (store/chroma) and chunks ARE committed — the deployed app reads them.
+# Raw HTML is not committed (re-fetch with the loader).
+/store/raw/
+/data/
+
+# ONNX model files (~90 MB) — downloaded on first use (locally into models/, on Vercel into /tmp)
+/models/
+
+# eval output (regenerate with python eval/run_eval.py)
+eval/report.md
+
+# Vercel CLI
+.vercel/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

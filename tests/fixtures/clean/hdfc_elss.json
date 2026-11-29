@@ -1,0 +1,34 @@
+{
+  "id": "hdfc_elss",
+  "name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+  "type": "elss",
+  "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "fetched_at": "2026-11-29",
+  "fields": {
+    "expense_ratio": "SAMPLE-0.00%",
+    "exit_load": "SAMPLE exit load text",
+    "min_sip": "SAMPLE ₹000",
+    "min_lumpsum": "SAMPLE ₹000",
+    "lock_in": "SAMPLE 3 years",
+    "riskometer": "SAMPLE risk level",
+    "benchmark": "SAMPLE benchmark index",
+    "fund_manager": "SAMPLE manager name",
+    "aum": "SAMPLE ₹0 Cr",
+    "launch_date": "SAMPLE date",
+    "nav_date": null,
+    "fund_category": "Equity — ELSS (SAMPLE)",
+    "investment_objective": "SAMPLE objective sentence for tests.",
+    "stamp_duty": null,
+    "tax_implication": "SAMPLE tax text."
+  },
+  "sections": [
+    {
+      "heading": "About the fund",
+      "text": "SAMPLE paragraph sentence 0 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 1 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 2 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 3 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 4 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 5 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 6 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 7 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 8 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 9 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 10 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 11 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 12 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 13 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 14 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 15 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 16 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 17 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 18 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 19 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 20 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 21 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 22 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 23 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 24 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 25 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 26 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 27 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 28 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 29 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 30 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 31 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 32 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 33 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 34 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 35 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 36 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 37 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 38 describing the fund's approach for testing the splitter. SAMPLE paragraph sentence 39 describing the fund's approach for testing the splitter."
+    },
+    {
+      "heading": "Fund details",
+      "text": "SAMPLE short fund details section with a few words for testing."
+    }
+  ]
+}

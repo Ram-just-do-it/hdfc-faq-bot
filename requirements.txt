@@ -1,0 +1,10 @@
+# Runtime dependencies — this is what Vercel installs. Kept lean to fit the
+# 500 MB Python function limit (no PyTorch: embeddings use ChromaDB's ONNX MiniLM).
+# For the full local pipeline (loader, tests, optional PyTorch backend) use requirements-dev.txt.
+
+fastapi>=0.110
+uvicorn>=0.29
+chromadb>=0.5          # vector DB + ONNX all-MiniLM-L6-v2 embedder
+groq>=0.9
+pyyaml>=6.0
+python-dotenv>=1.0

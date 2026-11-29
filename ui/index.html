@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Mutual Fund FAQ — HDFC Mutual Fund</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2300b386'/%3E%3Cpath d='M5 16l5-5 3 3 6-6' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --green: #00b386;
+    --green-strong: #00a079;
+    --green-soft: #e6f7f2;
+    --green-tint: #f2fbf8;
+    --ink: #2d2f3a;
+    --ink-2: #44475b;
+    --muted: #7c7e8c;
+    --line: #e9eaee;
+    --bg: #ffffff;
+    --bg-2: #f7f8fa;
+    --amber: #e6a23c;
+    --amber-soft: #fff8ec;
+    --red: #eb5b3c;
+    --red-soft: #fff2ef;
+    --radius: 16px;
+    --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 4px 16px rgba(16, 24, 40, .06);
+    --maxw: 760px;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink-2);
+    font: 15px/1.55 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    display: flex; flex-direction: column;
+  }
+  button { font: inherit; cursor: pointer; }
+  a { color: inherit; }
+
+  /* ---------- header ---------- */
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,.92); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar { max-width: 1100px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 12px; }
+  .logo {
+    width: 36px; height: 36px; border-radius: 10px; flex: none;
+    background: linear-gradient(135deg, #00c897, #00a079);
+    display: grid; place-items: center; color: #fff;
+  }
+  .brand h1 { margin: 0; font-size: 16px; font-weight: 600; color: var(--ink); letter-spacing: -.01em; }
+  .brand p { margin: 0; font-size: 12.5px; color: var(--muted); }
+  .spacer { flex: 1; }
+  .status {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted);
+    padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px; white-space: nowrap;
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: #c4c6cf; }
+  .status.ok .dot { background: var(--green); box-shadow: 0 0 0 3px var(--green-soft); }
+  .status.down .dot { background: var(--red); }
+  .ghost {
+    border: 1px solid var(--line); background: #fff; color: var(--ink-2);
+    padding: 6px 12px; border-radius: 10px; font-size: 13px; display: inline-flex; gap: 6px; align-items: center;
+  }
+  .ghost:hover { background: var(--bg-2); }
+
+  /* ---------- thread ---------- */
+  main { flex: 1; overflow-y: auto; scroll-behavior: smooth; }
+  .thread { max-width: var(--maxw); margin: 0 auto; padding: 28px 20px 24px; }
+
+  /* empty state */
+  .welcome { text-align: center; padding: 6vh 0 12px; animation: fade .35s ease; }
+  .welcome .icon {
+    width: 56px; height: 56px; margin: 0 auto 18px; border-radius: 16px;
+    background: var(--green-soft); color: var(--green-strong); display: grid; place-items: center;
+  }
+  .welcome h2 { margin: 0 0 8px; font-size: 26px; line-height: 1.25; color: var(--ink); font-weight: 600; letter-spacing: -.02em; }
+  .welcome .sub { margin: 0 auto 18px; max-width: 520px; color: var(--muted); }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500;
+    color: var(--green-strong); background: var(--green-soft); padding: 6px 12px; border-radius: 999px;
+  }
+  .examples { display: grid; gap: 10px; margin: 28px auto 0; max-width: 560px; text-align: left; }
+  .example {
+    display: flex; align-items: center; gap: 12px; width: 100%;
+    border: 1px solid var(--line); background: #fff; border-radius: 14px; padding: 14px 16px;
+    color: var(--ink); text-align: left; transition: border-color .15s, box-shadow .15s, transform .15s;
+  }
+  .example:hover { border-color: #bfe9dc; box-shadow: var(--shadow); transform: translateY(-1px); }
+  .example .ex-ico {
+    width: 32px; height: 32px; flex: none; border-radius: 9px; background: var(--bg-2);
+    display: grid; place-items: center; color: var(--green-strong);
+  }
+  .example .arrow { margin-left: auto; color: #b5b7c2; }
+  .covered { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
+  .covered span {
+    display: inline-block; margin: 4px 3px 0; padding: 3px 9px; border-radius: 999px;
+    background: var(--bg-2); border: 1px solid var(--line); color: var(--ink-2);
+  }
+
+  /* messages */
+  .msg { display: flex; gap: 12px; margin: 0 0 22px; animation: fade .25s ease; }
+  .msg.user { justify-content: flex-end; }
+  .bubble-user {
+    max-width: 80%; background: var(--green-tint); border: 1px solid #d3f1e7; color: var(--ink);
+    padding: 10px 14px; border-radius: 18px 18px 4px 18px; white-space: pre-wrap; word-wrap: break-word;
+  }
+  .avatar {
+    width: 30px; height: 30px; flex: none; border-radius: 9px; margin-top: 2px;
+    background: linear-gradient(135deg, #00c897, #00a079); color: #fff; display: grid; place-items: center;
+  }
+  .card {
+    flex: 1; min-width: 0; background: #fff; border: 1px solid var(--line); border-radius: 4px 18px 18px 18px;
+    padding: 14px 16px; box-shadow: var(--shadow); color: var(--ink);
+  }
+  .card .label {
+    display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px;
+  }
+  .card .text { white-space: pre-wrap; word-wrap: break-word; }
+  .card.refusal { border-left: 3px solid var(--amber); background: linear-gradient(90deg, var(--amber-soft), #fff 40%); }
+  .card.refusal .label { color: #b7791f; }
+  .card.pii_block { border-left: 3px solid var(--red); background: var(--red-soft); }
+  .card.pii_block .label { color: var(--red); }
+  .card.not_found .label, .card.invalid .label, .card.error .label { color: var(--muted); }
+  .card.error { border-left: 3px solid #c4c6cf; }
+  .meta { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+  .source {
+    display: inline-flex; align-items: center; gap: 6px; max-width: 100%;
+    font-size: 13px; font-weight: 500; color: var(--green-strong); text-decoration: none;
+    background: var(--green-tint); border: 1px solid #d3f1e7; padding: 5px 10px; border-radius: 999px;
+  }
+  .source:hover { background: var(--green-soft); }
+  .source .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .updated { font-size: 12px; color: var(--muted); }
+
+  .typing { display: inline-flex; gap: 4px; padding: 6px 2px; }
+  .typing i { width: 7px; height: 7px; border-radius: 50%; background: #c4c6cf; animation: blink 1.2s infinite ease-in-out; }
+  .typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
+
+  /* ---------- composer ---------- */
+  .dock { border-top: 1px solid var(--line); background: #fff; padding: 12px 20px calc(10px + env(safe-area-inset-bottom)); }
+  .dock-inner { max-width: var(--maxw); margin: 0 auto; }
+  .warn {
+    display: none; align-items: center; gap: 8px; margin-bottom: 8px; padding: 8px 12px; border-radius: 10px;
+    background: var(--red-soft); color: #b5432a; font-size: 13px;
+  }
+  .warn.show { display: flex; }
+  .composer {
+    display: flex; align-items: flex-end; gap: 8px; border: 1.5px solid var(--line); border-radius: 18px;
+    padding: 8px 8px 8px 16px; background: #fff; transition: border-color .15s, box-shadow .15s;
+  }
+  .composer:focus-within { border-color: var(--green); box-shadow: 0 0 0 4px var(--green-soft); }
+  textarea {
+    flex: 1; border: 0; outline: 0; resize: none; font: inherit; color: var(--ink); background: transparent;
+    max-height: 160px; padding: 7px 0; line-height: 1.5;
+  }
+  textarea::placeholder { color: #a3a5b1; }
+  .send {
+    width: 38px; height: 38px; flex: none; border: 0; border-radius: 12px; background: var(--green); color: #fff;
+    display: grid; place-items: center; transition: background .15s, opacity .15s;
+  }
+  .send:hover { background: var(--green-strong); }
+  .send:disabled { opacity: .35; cursor: not-allowed; }
+  .disclaimer { margin: 8px 0 0; text-align: center; font-size: 11.5px; color: var(--muted); line-height: 1.45; }
+  .disclaimer b { color: var(--ink-2); font-weight: 600; }
+  .demo-note { color: #9a9cab; }
+  .card.rate_limited { border-left: 3px solid #c4c6cf; }
+  .card.rate_limited .label { color: var(--muted); }
+
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { 0%, 80%, 100% { opacity: .3; transform: scale(.85); } 40% { opacity: 1; transform: scale(1); } }
+
+  @media (max-width: 600px) {
+    .bar { padding: 10px 14px; }
+    .brand p, .status .txt { display: none; }
+    .thread { padding: 18px 14px; }
+    .welcome { padding-top: 2vh; }
+    .welcome h2 { font-size: 22px; }
+    .welcome .sub { font-size: 14px; }
+    .examples { margin-top: 20px; }
+    .example { padding: 12px 14px; }
+    .disclaimer .long { display: none; }
+    .bubble-user { max-width: 88%; }
+    .avatar { display: none; }
+    .dock { padding: 10px 12px calc(8px + env(safe-area-inset-bottom)); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="logo" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+    </div>
+    <div class="brand">
+      <h1>Mutual Fund FAQ</h1>
+      <p>HDFC Mutual Fund · facts from public scheme pages</p>
+    </div>
+    <div class="spacer"></div>
+    <span class="status" id="status" title="Assistant status"><span class="dot"></span><span class="txt">Connecting…</span></span>
+    <button class="ghost" id="newChat" title="Start a new chat">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      New chat
+    </button>
+  </div>
+</header>
+
+<main id="scroller">
+  <div class="thread" id="thread">
+    <section class="welcome" id="welcome">
+      <div class="icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+      </div>
+      <h2>Hi! Ask me facts about HDFC Mutual Fund schemes.</h2>
+      <p class="sub">Expense ratio, exit load, minimum SIP, lock-in, riskometer, benchmark and more — answered from official public pages, with a source link on every answer.</p>
+      <span class="badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        Facts-only. No investment advice.
+      </span>
+
+      <div class="examples" id="examples"></div>
+
+      <div class="covered">Covers:
+        <span>HDFC Large Cap</span><span>HDFC Flexi Cap</span><span>HDFC ELSS Tax Saver</span><span>HDFC Mid Cap</span>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="dock">
+  <div class="dock-inner">
+    <div class="warn" id="warn" role="alert">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 9v4M12 17h.01"/><circle cx="12" cy="12" r="10"/></svg>
+      <span>This looks like personal information (PAN, Aadhaar, phone, email, OTP or account number). Please remove it — I don't need it.</span>
+    </div>
+    <form class="composer" id="form" autocomplete="off">
+      <textarea id="input" rows="1" maxlength="500"
+        placeholder="Ask about expense ratio, exit load, SIP, lock-in… (don't share personal details)"
+        aria-label="Your question"></textarea>
+      <button class="send" id="send" type="submit" aria-label="Send" disabled>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </form>
+    <p class="disclaimer">
+      <b>Facts-only. No investment advice.</b> Answers come from public scheme pages and may change.
+      <span class="long">Mutual fund investments are subject to market risks; read all scheme-related documents carefully.</span>
+      <br /><span class="demo-note">Demo project — not affiliated with Groww or HDFC Mutual Fund.</span>
+    </p>
+  </div>
+</div>
+
+<script>
+(() => {
+  const EXAMPLES = [
+    { q: "What is the expense ratio of HDFC Mid Cap Fund?", icon: "%" },
+    { q: "What is the lock-in period for HDFC ELSS Tax Saver?", icon: "🔒" },
+    { q: "What is the minimum SIP for HDFC Flexi Cap Fund?", icon: "₹" },
+  ];
+  const LABELS = {
+    refusal:   "Facts-only reply",
+    pii_block: "Personal details blocked",
+    not_found: "Not in sources",
+    invalid:   "Check your question",
+    error:     "Something went wrong",
+    rate_limited: "Slow down",
+  };
+  // Mirrors the server-side PII filter (the server check is the one that counts)
+  const PII = [
+    /\b[A-Z]{5}[0-9]{4}[A-Z]\b/i,                                   // PAN
+    /\b\d{4}[\s-]?\d{4}[\s-]?\d{4}\b/,                              // Aadhaar
+    /(?<![\d₹])(?:\+?91[\s-]?|0)?[6-9]\d{4}[\s-]?\d{5}\b/,           // phone
+    /[\w.+-]+@[\w-]+\.[\w.-]+/,                                     // email
+    /\b(?:otp|one[\s-]?time\s+password|verification\s+code|pin)\b\D{0,15}\d{4,8}\b/i,
+    /\b(?:account|a\/c|acc|acct|folio|ifsc|demat|client\s+id)\b\D{0,20}[A-Z0-9]{6,18}\b/i,
+    /(?<![\d₹.,])\d{9,18}(?![\d.,%])/,
+  ];
+
+  const $ = (id) => document.getElementById(id);
+  const thread = $("thread"), scroller = $("scroller"), input = $("input"),
+        send = $("send"), form = $("form"), warn = $("warn"), welcome = $("welcome");
+  let sessionId = crypto.randomUUID ? crypto.randomUUID() : String(Date.now());
+  let busy = false;
+  let lastScheme = null;          // sent back so follow-ups work on serverless hosts
+
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;          // textContent = no HTML injection
+    return n;
+  };
+  const svg = (html) => { const s = el("span"); s.innerHTML = html; return s.firstChild; }; // static icons only
+  const ICON_BOT = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/></svg>';
+  const ICON_LINK = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>';
+  const ICON_EXT = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>';
+
+  // ---------- examples ----------
+  EXAMPLES.forEach(({ q, icon }) => {
+    const b = el("button", "example"); b.type = "button";
+    b.append(el("span", "ex-ico", icon), el("span", null, q), svg(`<span class="arrow">${ICON_EXT}</span>`));
+    b.addEventListener("click", () => ask(q));
+    $("examples").append(b);
+  });
+
+  // ---------- health ----------
+  fetch("/health").then(r => r.json()).then(h => {
+    const s = $("status");
+    s.classList.add(h.status === "ok" ? "ok" : "down");
+    s.querySelector(".txt").textContent = h.status === "ok"
+      ? (h.last_updated ? `Sources updated ${h.last_updated}` : "Online")
+      : "Not ready";
+    if (h.status !== "ok" && h.error) s.title = h.error;
+  }).catch(() => {
+    const s = $("status"); s.classList.add("down"); s.querySelector(".txt").textContent = "Offline";
+  });
+
+  // ---------- rendering ----------
+  function scrollDown() { scroller.scrollTop = scroller.scrollHeight; }
+
+  function addUser(text) {
+    const row = el("div", "msg user");
+    row.append(el("div", "bubble-user", text));
+    thread.append(row); scrollDown();
+  }
+
+  function addTyping() {
+    const row = el("div", "msg bot");
+    row.append(svg(`<div class="avatar">${ICON_BOT}</div>`));
+    const card = el("div", "card");
+    card.append(svg('<span class="typing"><i></i><i></i><i></i></span>'));
+    row.append(card); thread.append(row); scrollDown();
+    return row;
+  }
+
+  function addAnswer(data, row) {
+    row = row || el("div", "msg bot");
+    row.textContent = "";
+    row.append(svg(`<div class="avatar">${ICON_BOT}</div>`));
+    const type = data.type || "error";
+    const card = el("div", `card ${type}`);
+    if (LABELS[type]) card.append(el("div", "label", LABELS[type]));
+    card.append(el("div", "text", data.answer || "Sorry, something went wrong."));
+
+    if (data.source_url || data.last_updated) {
+      const meta = el("div", "meta");
+      if (data.source_url && /^https:\/\//.test(data.source_url)) {
+        const a = el("a", "source");
+        a.href = data.source_url; a.target = "_blank"; a.rel = "noopener noreferrer";
+        a.title = data.source_url;
+        a.append(svg(ICON_LINK), el("span", "t", data.source_title || "Source"), svg(ICON_EXT));
+        meta.append(a);
+      }
+      if (data.last_updated) meta.append(el("span", "updated", `Last updated from sources: ${data.last_updated}`));
+      card.append(meta);
+    }
+    row.append(card);
+    if (!row.isConnected) thread.append(row);
+    scrollDown();
+  }
+
+  // ---------- input ----------
+  const hasPII = (t) => PII.some(rx => rx.test(t));
+
+  function refresh() {
+    input.style.height = "auto";
+    input.style.height = Math.min(input.scrollHeight, 160) + "px";
+    const t = input.value.trim();
+    const pii = hasPII(t);
+    warn.classList.toggle("show", pii);
+    send.disabled = busy || !t || pii;
+  }
+
+  async function ask(text) {
+    text = (text || "").trim();
+    if (!text || busy) return;
+    if (hasPII(text)) { warn.classList.add("show"); return; }
+    if (welcome.isConnected) welcome.remove();
+    busy = true; input.value = ""; refresh();
+    addUser(text);
+    const pending = addTyping();
+    try {
+      const r = await fetch("/chat", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: text, session_id: sessionId, last_scheme: lastScheme }),
+      });
+      const data = await r.json();
+      if (data.session_id) sessionId = data.session_id;
+      if ("last_scheme" in data) lastScheme = data.last_scheme || null;
+      addAnswer(data, pending);
+    } catch (e) {
+      addAnswer({ type: "error", answer: "I couldn't reach the server. Please check it's running and try again." }, pending);
+    } finally {
+      busy = false; refresh(); input.focus();
+    }
+  }
+
+  form.addEventListener("submit", (e) => { e.preventDefault(); ask(input.value); });
+  input.addEventListener("input", refresh);
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(input.value); }
+  });
+  $("newChat").addEventListener("click", () => {
+    sessionId = crypto.randomUUID ? crypto.randomUUID() : String(Date.now());
+    lastScheme = null;
+    thread.textContent = ""; thread.append(welcome); input.value = ""; refresh(); input.focus();
+    scroller.scrollTop = 0;
+  });
+  // shorter placeholder on small screens so it doesn't wrap
+  const mq = window.matchMedia("(max-width: 600px)");
+  const setPlaceholder = () => {
+    input.placeholder = mq.matches
+      ? "Ask about a fund (no personal details)"
+      : "Ask about expense ratio, exit load, SIP, lock-in… (don't share personal details)";
+  };
+  setPlaceholder(); mq.addEventListener?.("change", setPlaceholder);
+  if (!mq.matches) input.focus();
+})();
+</script>
+</body>
+</html>

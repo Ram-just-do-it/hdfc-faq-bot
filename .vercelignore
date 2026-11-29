@@ -1,0 +1,25 @@
+# Files Vercel does NOT need at runtime (keeps the function under the 500 MB limit).
+# The app only needs: app.py, src/, ui/, config/, store/chroma/, requirements.txt
+
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+tests/
+eval/
+scripts/
+Data/
+Doc/
+models/
+*.md
+
+store/raw/
+store/clean/
+store/chunks/
+data/
+
+requirements-dev.txt
+pytest.ini

@@ -1,0 +1,21 @@
+{
+  "id": "hdfc_amc",
+  "name": "HDFC Mutual Fund",
+  "type": "amc_overview",
+  "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+  "fetched_at": "2026-11-29",
+  "fields": {
+    "amc_name": "HDFC Mutual Fund (SAMPLE)",
+    "total_schemes": "SAMPLE 00",
+    "aum": "SAMPLE ₹0 Cr",
+    "ceo": null,
+    "cio": null,
+    "about": "SAMPLE about text for the AMC."
+  },
+  "sections": [
+    {
+      "heading": "About HDFC Mutual Fund",
+      "text": "SAMPLE AMC overview text used only for unit tests of the chunker."
+    }
+  ]
+}

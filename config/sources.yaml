@@ -1,0 +1,35 @@
+# The ONLY pages the loader is allowed to fetch. Links inside them are never followed.
+# aliases: how users refer to each scheme (used by Phase 4 scheme detection)
+
+amc: HDFC Mutual Fund
+
+sources:
+  - id: hdfc_amc
+    type: amc_overview
+    name: HDFC Mutual Fund
+    url: https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+    aliases: ["hdfc mutual fund", "hdfc mutual funds", "hdfc mf", "hdfc amc", "amc"]
+
+  - id: hdfc_large_cap
+    type: large_cap
+    name: HDFC Large Cap Fund Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+    aliases: ["large cap", "largecap", "large-cap", "top 100", "top100", "bluechip"]
+
+  - id: hdfc_flexi_cap
+    type: flexi_cap
+    name: HDFC Flexi Cap Direct Plan Growth
+    url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+    aliases: ["flexi cap", "flexicap", "flexi-cap", "equity fund", "hdfc equity"]
+
+  - id: hdfc_elss
+    type: elss
+    name: HDFC ELSS Tax Saver Fund Direct Plan Growth
+    url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+    aliases: ["elss", "tax saver", "taxsaver", "tax-saver", "tax saving", "80c"]
+
+  - id: hdfc_mid_cap
+    type: mid_cap
+    name: HDFC Mid Cap Fund Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+    aliases: ["mid cap", "midcap", "mid-cap", "mid cap opportunities", "mid cap opportunity"]
