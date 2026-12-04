@@ -1,0 +1,47 @@
+name: Refresh data
+
+# Re-fetches the source pages, rebuilds the knowledge base (store/) and pushes it.
+# Vercel then redeploys automatically with the fresh data.
+on:
+  workflow_dispatch:            # "Run workflow" button in the Actions tab
+  schedule:
+    - cron: "30 3 * * 1"        # every Monday 09:00 IST
+
+permissions:
+  contents: write               # allows the job to push the refreshed store/
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DATA_DIR: store
+      EMBED_BACKEND: onnx
+      USE_BROWSER_FALLBACK: "true"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements-dev.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Fetch latest pages and rebuild the index
+        run: python scripts/ingest.py
+
+      - name: Commit and push if the data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A store
+          if git diff --cached --quiet; then
+            echo "No changes in the data."
+          else
+            git commit -m "Refresh sources - $(date -u +'%d %b %Y')"
+            git push
+          fi
