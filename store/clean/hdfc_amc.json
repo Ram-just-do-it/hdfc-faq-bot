@@ -3,7 +3,7 @@
   "name": "HDFC Mutual Fund",
   "type": "amc_overview",
   "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-  "fetched_at": "2026-11-29",
+  "fetched_at": "2026-12-04",
   "fetch_method": "http",
   "fields": {
     "amc_name": "HDFC Mutual Fund",
@@ -31,70 +31,70 @@
     },
     {
       "heading": "Risk",
-      "text": "NAV Expense Ratio 1Y Returns 3Y Returns 5Y Returns 7Y Returns 10Y Returns Rating Fund Size (in Cr) Exit Load HDFC Pharma And Healthcare Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 23.96 1.07 33.6% 30.9% -- -- -- 5 ₹3,665 Exit load of 1%, if redeemed within 30 days. HDFC Flexi Cap Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 2,410.36 0.74 5.6% 17.6% 18.6% 19.1% 17.2% 5 ₹1,10,441 Exit load of 1% if redeemed within 1 year HDFC Defence Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 30.83 0.89 25.3% 32.1% -- -- -- -- ₹11,130 Exit load of 1%, if redeemed within 1 year. HDFC Mid Cap Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 232.01 0.73 2.6% 15.8% 19.5% 22.4% 18.0% 4 ₹1,00,687 Exit load of 1% if redeemed within 1 year. HDFC Silver ETF FoF"
-    },
-    {
-      "heading": "Commodities",
-      "text": "Very High 25.53 0.22 -5.7% 26.6% -- -- -- -- ₹3,787 Exit load of 1%, if redeemed within 15 days. HDFC Small Cap Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 155.44 0.79 -3.1% 8.4% 14.4% 20.8% 17.8% 2 ₹38,960 Exit load of 1% if redeemed within 1 year HDFC NIFTY 50 Index Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 250.70 0.29 -1.6% 9.9% 9.5% 12.2% 13.2% 2 ₹22,727 Exit load of 0.25% if redeemed within 3 days HDFC Balanced Advantage Fund"
+      "text": "NAV Expense Ratio 1Y Returns 3Y Returns 5Y Returns 7Y Returns 10Y Returns Rating Fund Size (in Cr) Exit Load HDFC Multi Asset Allocation Fund"
     },
     {
       "heading": "Hybrid",
-      "text": "Very High 587.17 0.76 1.2% 11.4% 15.2% 15.8% 14.1% 5 ₹1,01,431 Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 1 year. See more HDFC Multi Cap Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 20.24 0.95 -0.6% 11.4% -- -- -- 2 ₹19,080 Exit load of 1% if redeemed within 1 year. HDFC Large Cap Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 1,283.74 0.99 0.2% 10.5% 12.6% 13.7% 13.5% 4 ₹37,466 Exit load of 1% if redeemed within 1 year HDFC Focused Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 285.61 0.82 4.5% 17.2% 18.9% 19.4% 16.3% 5 ₹26,955 Exit load of 1% if redeemed within 1 year HDFC Transportation and Logistics Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 20.63 1.13 10.7% 23.5% -- -- -- -- ₹2,004 Exit load of 1%, if redeemed within 30 days. HDFC BSE Sensex Index Fund"
-    },
-    {
-      "heading": "Equity",
-      "text": "Very High 798.20 0.23 -2.1% 9.0% 8.9% 11.6% 13.2% 1 ₹8,216 Exit load of 0.25% if redeemed within 3 days HDFC Liquid Fund"
+      "text": "Very High 86.69 1.01 2.9% 11.7% 11.2% 14.2% 11.7% 3 ₹5,685 Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 12 months. See more HDFC Medium to Long Term Fund"
     },
     {
       "heading": "Moderate",
-      "text": "5,649.60 0.2 6.5% 6.9% 6.4% 5.7% 6.0% 3 ₹71,083 Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days. See more HDFC Large & Mid Cap Fund"
+      "text": "67.16 0.8 3.1% 6.5% 5.6% 5.8% 5.2% 3 ₹799 - HDFC ELSS - Tax Saver Fund"
     },
     {
       "heading": "Equity",
-      "text": "Very High 374.98 0.91 1.1% 12.8% 14.8% 18.1% 15.7% 3 ₹28,087 Exit load of 1% if redeemed within 1 year View All"
+      "text": "Very High 1,584.36 1.18 0.4% 13.2% 15.4% 16.8% 14.3% 5 ₹15,108 - HDFC BSE Sensex Index Fund"
     },
     {
-      "heading": "HDFC Large & Mid Cap Fund Direct Growth",
+      "heading": "Equity",
+      "text": "Very High 798.44 0.23 -1.4% 8.2% 8.7% 11.8% 13.2% 1 ₹8,216 Exit load of 0.25% if redeemed within 3 days HDFC Money Market Fund"
+    },
+    {
+      "heading": "Moderate",
+      "text": "6,382.51 0.22 6.4% 7.3% 6.8% 6.4% 6.7% 3 ₹28,352 - HDFC Equity Savings Fund"
+    },
+    {
+      "heading": "High",
+      "text": "79.34 1.33 4.4% 8.7% 9.0% 10.3% 9.9% 3 ₹5,445 Exit load For units in excess of 15% of the investment,1% will be charged for redemption within 1 month. See more HDFC Gilt Fund"
+    },
+    {
+      "heading": "Moderate",
+      "text": "60.25 0.46 2.8% 6.0% 5.2% 5.7% 5.3% 3 ₹1,771 - HDFC Overnight Fund"
+    },
+    {
+      "heading": "Low",
+      "text": "4,134.05 0.11 5.3% 5.9% 5.8% 5.0% 5.3% 3 ₹12,205 - HDFC Income Plus Arbitrage Active FoF Fund"
+    },
+    {
+      "heading": "Moderate",
+      "text": "46.12 0.02 4.9% 7.7% 10.3% 12.7% 11.5% -- ₹2,672 - HDFC Value Fund"
+    },
+    {
+      "heading": "Equity",
+      "text": "Very High 930.33 1.08 8.2% 15.3% 14.9% 17.4% 15.7% 4 ₹8,037 Exit load of 1% if redeemed within 1 year HDFC Ultra Short to Short Term Fund"
+    },
+    {
+      "heading": "Moderate",
+      "text": "68.16 0.46 5.7% 7.2% 6.8% 6.7% 7.0% 3 ₹15,276 - HDFC Retirement Fund"
+    },
+    {
+      "heading": "Hybrid",
+      "text": "Very High 44.04 1.11 -2.1% 7.8% 10.1% 13.6% 13.2% 2 ₹1,521 - HDFC Retirement Fund"
+    },
+    {
+      "heading": "Equity",
+      "text": "Very High 58.78 0.9 0.1% 10.3% 13.5% 18.4% 16.4% 3 ₹6,711 - HDFC Multi Asset Active FoF Fund"
+    },
+    {
+      "heading": "Hybrid",
+      "text": "Very High 21.06 0.14 4.1% 12.4% 13.3% -- -- 3 ₹5,889 Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 365 days. See more HDFC NIFTY Next 50 Index Fund"
+    },
+    {
+      "heading": "Equity",
+      "text": "Very High 17.39 0.38 7.9% 15.1% 12.0% -- -- 4 ₹2,554 - View All"
+    },
+    {
+      "heading": "HDFC NIFTY Next 50 Index Fund Direct Growth",
       "text": "Invest Now No Data Available Key information about HDFC Mutual Fund Mutual fund name"
     },
     {
@@ -106,64 +106,64 @@
       "text": "Now let us jump and check about these top 15 mutual fund schemes."
     },
     {
-      "heading": "HDFC Pharma And Healthcare Fund Direct Growth",
-      "text": "Fund Performance: The HDFC Pharma And Healthcare Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Pharma And Healthcare Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹3,665Cr 1Y Returns 33.6%"
+      "heading": "HDFC Multi Asset Allocation Fund Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 11.66% & 11.24%. The HDFC Multi Asset Allocation Fund comes under the Hybrid category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Multi Asset Allocation Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹5,685Cr 1Y Returns 2.9%"
     },
     {
-      "heading": "HDFC Flexi Cap Direct Plan Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 17.56% & 18.6%. The HDFC Flexi Cap Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Flexi Cap Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹1,10,441Cr 1Y Returns 5.6%"
+      "heading": "HDFC Medium to Long Term Fund Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 6.5% & 5.58%. The HDFC Medium to Long Term Fund comes under the Debt category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Medium to Long Term Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹799Cr 1Y Returns 3.1%"
     },
     {
-      "heading": "HDFC Defence Fund Direct Growth",
-      "text": "Fund Performance: The HDFC Defence Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Defence Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹11,130Cr 1Y Returns 25.3%"
-    },
-    {
-      "heading": "HDFC Mid Cap Fund Direct Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 15.81% & 19.46%. The HDFC Mid Cap Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Mid Cap Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹1,00,687Cr 1Y Returns 2.6%"
-    },
-    {
-      "heading": "HDFC Silver ETF FoF Direct Growth",
-      "text": "Fund Performance: The HDFC Silver ETF FoF comes under the Commodities category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Silver ETF FoF is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹3,787Cr 1Y Returns -5.7%"
-    },
-    {
-      "heading": "HDFC Small Cap Fund Direct Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 8.44% & 14.36%. The HDFC Small Cap Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Small Cap Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹38,960Cr 1Y Returns -3.1%"
-    },
-    {
-      "heading": "HDFC NIFTY 50 Index Fund Direct Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 9.87% & 9.47%. The HDFC NIFTY 50 Index Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC NIFTY 50 Index Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹22,727Cr 1Y Returns -1.6%"
-    },
-    {
-      "heading": "HDFC Balanced Advantage Fund Direct Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 11.45% & 15.16%. The HDFC Balanced Advantage Fund comes under the Hybrid category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Balanced Advantage Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹1,01,431Cr 1Y Returns 1.2%"
-    },
-    {
-      "heading": "HDFC Multi Cap Fund Direct Growth",
-      "text": "Fund Performance: The HDFC Multi Cap Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Multi Cap Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹19,080Cr 1Y Returns -0.6%"
-    },
-    {
-      "heading": "HDFC Large Cap Fund Direct Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 10.53% & 12.56%. The HDFC Large Cap Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Large Cap Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹37,466Cr 1Y Returns 0.2%"
-    },
-    {
-      "heading": "HDFC Focused Fund Direct Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 17.16% & 18.92%. The HDFC Focused Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Focused Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹26,955Cr 1Y Returns 4.5%"
-    },
-    {
-      "heading": "HDFC Transportation and Logistics Fund Direct Growth",
-      "text": "Fund Performance: The HDFC Transportation and Logistics Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Transportation and Logistics Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹2,004Cr 1Y Returns 10.7%"
+      "heading": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 13.19% & 15.38%. The HDFC ELSS - Tax Saver Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC ELSS - Tax Saver Fund is ₹500 and for SIP, it is ₹500. Min Investment Amt ₹500 AUM ₹15,108Cr 1Y Returns 0.4%"
     },
     {
       "heading": "HDFC BSE Sensex Index Fund Direct Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 9% & 8.87%. The HDFC BSE Sensex Index Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC BSE Sensex Index Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹8,216Cr 1Y Returns -2.1%"
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 8.21% & 8.66%. The HDFC BSE Sensex Index Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC BSE Sensex Index Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹8,216Cr 1Y Returns -1.4%"
     },
     {
-      "heading": "HDFC Liquid Direct Plan Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 6.87% & 6.43%. The HDFC Liquid Fund comes under the Debt category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Liquid Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹71,083Cr 1Y Returns 6.5%"
+      "heading": "HDFC Money Market Fund Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 7.29% & 6.8%. The HDFC Money Market Fund comes under the Debt category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Money Market Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹28,352Cr 1Y Returns 6.4%"
     },
     {
-      "heading": "HDFC Large & Mid Cap Fund Direct Growth",
-      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 12.79% & 14.75%. The HDFC Large & Mid Cap Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Large & Mid Cap Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹28,087Cr 1Y Returns 1.1%"
+      "heading": "HDFC Equity Savings Direct Plan Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 8.72% & 8.96%. The HDFC Equity Savings Fund comes under the Hybrid category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Equity Savings Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹5,445Cr 1Y Returns 4.4%"
+    },
+    {
+      "heading": "HDFC Gilt Fund Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 6.03% & 5.24%. The HDFC Gilt Fund comes under the Debt category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Gilt Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹1,771Cr 1Y Returns 2.8%"
+    },
+    {
+      "heading": "HDFC Overnight Fund Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 5.93% & 5.76%. The HDFC Overnight Fund comes under the Debt category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Overnight Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹12,205Cr 1Y Returns 5.3%"
+    },
+    {
+      "heading": "HDFC Income Plus Arbitrage Active FoF Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 7.68% & 10.32%. The HDFC Income Plus Arbitrage Active FoF Fund comes under the Hybrid category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Income Plus Arbitrage Active FoF Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹2,672Cr 1Y Returns 4.9%"
+    },
+    {
+      "heading": "HDFC Value Fund Direct Plan Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 15.27% & 14.91%. The HDFC Value Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Value Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹8,037Cr 1Y Returns 8.2%"
+    },
+    {
+      "heading": "HDFC Ultra Short to Short Term Fund Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 7.24% & 6.75%. The HDFC Ultra Short to Short Term Fund comes under the Debt category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Ultra Short to Short Term Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹15,276Cr 1Y Returns 5.7%"
+    },
+    {
+      "heading": "HDFC Retirement Fund Hybrid Equity Plan Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 7.79% & 10.05%. The HDFC Retirement Fund comes under the Hybrid category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Retirement Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹1,521Cr 1Y Returns -2.1%"
+    },
+    {
+      "heading": "HDFC Retirement Fund Equity Plan Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 10.26% & 13.46%. The HDFC Retirement Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Retirement Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹6,711Cr 1Y Returns 0.1%"
+    },
+    {
+      "heading": "HDFC Multi Asset Active FoF Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 12.42% & 13.26%. The HDFC Multi Asset Active FoF Fund comes under the Hybrid category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC Multi Asset Active FoF Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹5,889Cr 1Y Returns 4.1%"
+    },
+    {
+      "heading": "HDFC NIFTY Next 50 Index Fund Direct Growth",
+      "text": "Fund Performance: The fund's annualized returns for the past 3 years & 5 years has been around 15.1% & 11.97%. The HDFC NIFTY Next 50 Index Fund comes under the Equity category of HDFC Mutual Funds. Minimum Investment Amount: Lump sum minimum amount for HDFC NIFTY Next 50 Index Fund is ₹100 and for SIP, it is ₹100. Min Investment Amt ₹100 AUM ₹2,554Cr 1Y Returns 7.9%"
     },
     {
       "heading": "ASK Mutual Fund",
@@ -175,7 +175,7 @@
     },
     {
       "heading": "Commodities",
-      "text": "Groww Terminal 915 Terminal Stock Screens Algo Trading Groww Charts Groww Digest Demat Account Groww AMC PMS Bonds Credit US Stocks © 2016- 2026 Groww. All rights reserved. Version: 8.2.4 Share Market Indices F&O Mutual Funds ETFs Funds By Groww Calculators IPO Miscellaneous Top Gainers Stocks 52 Weeks High Stocks Tata Motors NHPC ITC Wipro BSE NTPC Top Losers Stocks 52 Weeks Low Stocks IREDA State Bank of India Adani Power CDSL Cochin Shipyard SJVN Most Traded Stocks Stocks Market Calender Tata Steel Tata Power Bharat Heavy Electricals Indian Oil Corporation HUDCO SAIL Stocks Feed Suzlon Energy Zomato (Eternal) Yes Bank Infosys NBCC IRCTC Share Market Live Update FII DII Activity IRFC Bharat Electronics HDFC Bank Vedanta Reliance Power Jaiprakash Power Ventures Stocks Sectors NIFTY 50 NIFTY Midcap 100 NIFTY 100 US Tech 100 NIFTY Realty Nikkei index SENSEX NIFTY Smallcap 100 NIFTY Auto Dow Jones Futures NIFTY PSU Bank NIFTY FMCG NIFTY BANK NIFTY MIDCAP 150 KOSPI Index Dow Jones Index Gift Nifty BSE BANKEX India VIX NIFTY Pharma HANG SENG Index BSE 100 FTSE 100 Index S&P 500 NIFTY NEXT 50 NIFTY Metal DAX Index NIFTY Fin Service CAC Index Nifty Pvt Bank NIFTY Bank Options SBI Options Bajaj Finance Options Axis Bank Options Hindustan Unilever Options NIFTY Bank Futures Finnifty Futures ITC Futures ICICI Bank Futures Biocon Futures Indusind Bank Futures Crude Oil Mini Future Price Gold Petal Future Price Silver Micro Future Price Nickel Future Price Natural Gas Mini MCX Option Chain Copper MCX Option Chain NIFTY 50 Options HDFC Bank Options Wipro Options DLF Options REC Options Yes Bank Futures Zomato Futures Ashok Leyland Futures HDFC Bank Futures UPL Futures Adani Enterprises Futures Gold Future Price Natural Gas Future Price Zinc Future Price Gold MCX Option Chain Gold Mini MCX Option Chain Commodities Expiry Calendar Bse Sensex Options Tata Steel Options NTPC Options Bajaj Auto Options Indusind Bank Options Tata Motors Futures Infosys Futures Asian Paints Futures Lupin Futures Cipla Futures IDFC First Bank Futures Gold Mini Future Price Natural Gas Mini Future Price Copper Future Price Crude Oil MCX Option Chain Silver MCX Option Chain Finnifty Options Infosys Options Asian Paints Options Coal India Options Ashok Leyland Options Tata Steel Futures BSE Sensex Futures Wipro Futures DLF Futures Bajaj Finance Futures Piramal Enterprises Futures Gold Ten Future Price Silver Future Price Aluminium Future Price Crude Oil Mini MCX Option Chain Silver Mini MCX Option Chain Tata Motors Options ITC Options ICICI Bank Options Adani Enterprises Options NIFTY 50 Futures Coal India Futures Axis Bank Futures Vedanta Futures Reliance Industries Futures Hindustan Copper Futures Crude Oil Future Price Gold Guinea Future Price Silver Mini Future Price Electricity Future Price Natural Gas MCX Option Chain Zinc MCX Option Chain MF Screener Debt Mutual Funds Best Multicap Mutual funds Best Contra Mutual funds Best Conservative Hybrid Mutual funds SBI Contra Fund Nippon India Nifty 500 Momentum 50 Index Fund HDFC Balanced Advantage Fund Quant Mid Cap Fund Bank of India Small Cap Fund Quant Multi Asset Fund Nippon India TATA Bandhan Edelweiss HSBC Union Quantum Shriram Compare Mutual Funds Best Debt Mutual funds Best Large Cap Mutual funds Best Value Oriented Mutual funds Parag Parikh Flexi Cap Fund HDFC Mid Cap Opportunities Fund Motilal Oswal Nifty India Defence Index Fund ICICI Prudential India Opportunities Fund Kotak Small Cap Fund Canara Robeco Bluechip Equity Fund GrowwMF Motilal Oswal Aditya Birla Axis Bank of India Bajaj Finserv Helios ITI Trust MF Knowledge Centre Best Equity Mutual funds Best Small Cap Mutual funds Best Arbitrage Mutual funds Motilal Oswal Midcap Fund SBI Small Cap Fund HDFC Small Cap Fund Kotak Multicap Fund ICICI Prudential Infrastructure Fund Bandhan Nifty Alpha 50 Index Fund SBI Quant Mirae Asset DSP Baroda BNP Paribas Mahindra Manulife Sundaram Samco Taurus Mutual Fund Houses Best Hybrid Mutual funds Best ELSS Mutual funds Best Dividend Yield Mutual funds Nippon India Small Cap Fund HDFC Flexi Cap Fund Tata Small Cap Fund Tata Ethical Fund Mirae Asset ELSS Tax Saver Fund Quant Infrastructure Fund HDFC PPFAS UTI Kotak Mahindra Zerodha Invesco Navi PGIM Mutual Funds Categories Best MidCap Mutual funds Best Sectoral Mutual funds Best Aggressive Hybrid Mutual funds Quant Small Cap Fund SBI Magnum Children's Benefit Fund UTI Nifty 50 Index Fund JM Flexicap Fund HSBC Small Cap Fund Franklin India Multi Cap Fund ICICI Prudential LIC Canara Robeco Whiteoak Franklin Templeton NJ JM 360 One"
+      "text": "Groww Terminal 915 Terminal Stock Screens Algo Trading Groww Charts Groww Digest Demat Account Groww AMC PMS Bonds Credit US Stocks © 2016- 2026 Groww. All rights reserved. Version: 8.2.6 Share Market Indices F&O Mutual Funds ETFs Funds By Groww Calculators IPO Miscellaneous Top Gainers Stocks 52 Weeks High Stocks Tata Motors NHPC ITC Wipro BSE NTPC Top Losers Stocks 52 Weeks Low Stocks IREDA State Bank of India Adani Power CDSL Cochin Shipyard SJVN Most Traded Stocks Stocks Market Calender Tata Steel Tata Power Bharat Heavy Electricals Indian Oil Corporation HUDCO SAIL Stocks Feed Suzlon Energy Zomato (Eternal) Yes Bank Infosys NBCC IRCTC Share Market Live Update FII DII Activity IRFC Bharat Electronics HDFC Bank Vedanta Reliance Power Jaiprakash Power Ventures Stocks Sectors NIFTY 50 NIFTY Midcap 100 NIFTY 100 US Tech 100 NIFTY Realty Nikkei index SENSEX NIFTY Smallcap 100 NIFTY Auto Dow Jones Futures NIFTY PSU Bank NIFTY FMCG NIFTY BANK NIFTY MIDCAP 150 KOSPI Index Dow Jones Index Gift Nifty BSE BANKEX India VIX NIFTY Pharma HANG SENG Index BSE 100 FTSE 100 Index S&P 500 NIFTY NEXT 50 NIFTY Metal DAX Index NIFTY Fin Service CAC Index Nifty Pvt Bank NIFTY Bank Options SBI Options Bajaj Finance Options Axis Bank Options Hindustan Unilever Options NIFTY Bank Futures Finnifty Futures ITC Futures ICICI Bank Futures Biocon Futures Indusind Bank Futures Crude Oil Mini Future Price Gold Petal Future Price Silver Micro Future Price Nickel Future Price Natural Gas Mini MCX Option Chain Copper MCX Option Chain NIFTY 50 Options HDFC Bank Options Wipro Options DLF Options REC Options Yes Bank Futures Zomato Futures Ashok Leyland Futures HDFC Bank Futures UPL Futures Adani Enterprises Futures Gold Future Price Natural Gas Future Price Zinc Future Price Gold MCX Option Chain Gold Mini MCX Option Chain Commodities Expiry Calendar Bse Sensex Options Tata Steel Options NTPC Options Bajaj Auto Options Indusind Bank Options Tata Motors Futures Infosys Futures Asian Paints Futures Lupin Futures Cipla Futures IDFC First Bank Futures Gold Mini Future Price Natural Gas Mini Future Price Copper Future Price Crude Oil MCX Option Chain Silver MCX Option Chain Finnifty Options Infosys Options Asian Paints Options Coal India Options Ashok Leyland Options Tata Steel Futures BSE Sensex Futures Wipro Futures DLF Futures Bajaj Finance Futures Piramal Enterprises Futures Gold Ten Future Price Silver Future Price Aluminium Future Price Crude Oil Mini MCX Option Chain Silver Mini MCX Option Chain Tata Motors Options ITC Options ICICI Bank Options Adani Enterprises Options NIFTY 50 Futures Coal India Futures Axis Bank Futures Vedanta Futures Reliance Industries Futures Hindustan Copper Futures Crude Oil Future Price Gold Guinea Future Price Silver Mini Future Price Electricity Future Price Natural Gas MCX Option Chain Zinc MCX Option Chain MF Screener Debt Mutual Funds Best Multicap Mutual funds Best Contra Mutual funds Best Conservative Hybrid Mutual funds SBI Contra Fund Nippon India Nifty 500 Momentum 50 Index Fund HDFC Balanced Advantage Fund Quant Mid Cap Fund Bank of India Small Cap Fund Quant Multi Asset Fund Nippon India TATA Bandhan Edelweiss HSBC Union Quantum Shriram Compare Mutual Funds Best Debt Mutual funds Best Large Cap Mutual funds Best Value Oriented Mutual funds Parag Parikh Flexi Cap Fund HDFC Mid Cap Opportunities Fund Motilal Oswal Nifty India Defence Index Fund ICICI Prudential India Opportunities Fund Kotak Small Cap Fund Canara Robeco Bluechip Equity Fund GrowwMF Motilal Oswal Aditya Birla Axis Bank of India Bajaj Finserv Helios ITI Trust MF Knowledge Centre Best Equity Mutual funds Best Small Cap Mutual funds Best Arbitrage Mutual funds Motilal Oswal Midcap Fund SBI Small Cap Fund HDFC Small Cap Fund Kotak Multicap Fund ICICI Prudential Infrastructure Fund Bandhan Nifty Alpha 50 Index Fund SBI Quant Mirae Asset DSP Baroda BNP Paribas Mahindra Manulife Sundaram Samco Taurus Mutual Fund Houses Best Hybrid Mutual funds Best ELSS Mutual funds Best Dividend Yield Mutual funds Nippon India Small Cap Fund HDFC Flexi Cap Fund Tata Small Cap Fund Tata Ethical Fund Mirae Asset ELSS Tax Saver Fund Quant Infrastructure Fund HDFC PPFAS UTI Kotak Mahindra Zerodha Invesco Navi PGIM Mutual Funds Categories Best MidCap Mutual funds Best Sectoral Mutual funds Best Aggressive Hybrid Mutual funds Quant Small Cap Fund SBI Magnum Children's Benefit Fund UTI Nifty 50 Index Fund JM Flexicap Fund HSBC Small Cap Fund Franklin India Multi Cap Fund ICICI Prudential LIC Canara Robeco Whiteoak Franklin Templeton NJ JM 360 One"
     },
     {
       "heading": "Equity",
