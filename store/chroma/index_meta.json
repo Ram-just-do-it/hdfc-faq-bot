@@ -1,7 +1,7 @@
 {
   "collection": "hdfc_mf_faq",
   "embed_model": "all-MiniLM-L6-v2 (onnx)",
-  "chunk_count": 210,
+  "chunk_count": 216,
   "sources": [
     "hdfc_amc",
     "hdfc_elss",
@@ -9,6 +9,6 @@
     "hdfc_large_cap",
     "hdfc_mid_cap"
   ],
-  "built_at": "2026-12-07T14:01:33+00:00",
-  "last_fetched_at": "2026-12-07"
+  "built_at": "2026-12-14T19:55:44+00:00",
+  "last_fetched_at": "2026-12-14"
 }
